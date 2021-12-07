@@ -1,5 +1,5 @@
 # MVP List
-[FauxTwitterClone, a Twitter clone, is a website for users to share brief thoughts, engage in light discussion, post memes, and spread propaganda.]
+jollyjingles, a goodreads clone, is a website for users to share brief thoughts, engage in light discussion, post memes, and spread propaganda.]
 
 ## 1. New account creation, log in, log out, and guest/demo login
 Users can sign up, log in, and log out.
