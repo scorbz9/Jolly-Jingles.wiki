@@ -11,6 +11,7 @@ jollyjingles, a goodreads clone, is a website for users to save and share holida
 ## 2. Hosting on Heroku
 
 ## 3. Jingles
+* 
 
 Users can see
 
@@ -18,7 +19,7 @@ Users can see
 
 ## 5. Reviews
 
-## 6. Listen Status??
+## 6. Add to My Jingles
 
 ## 7. Production README
 Brief explanation of what the app is and does.
