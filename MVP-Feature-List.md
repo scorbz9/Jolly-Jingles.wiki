@@ -13,11 +13,11 @@ jollyjingles, a goodreads clone, is a website for users to save and share holida
 ## 3. Jingles
 * Users can view jingle information 
 * Logged in users can access their collection using the 'My Jingles' link
-* Users can perform searches by song name or artist (bonus)
+* Users can perform searches by jingle name
 
-## 4. My jingles
+## 4. My Jingles
 * Logged in users can access saved jingles
-* Logged in users can see their list of shelves and add new shelves
+* Logged in users can see their list of collections and add new collections
 * Logged in users can rate jingles 
 * Logged in users can view, write, edit, or delete reviews
 
@@ -26,7 +26,7 @@ jollyjingles, a goodreads clone, is a website for users to save and share holida
 * Logged out users can access a review section in each song information page
 
 ## 6. Add to My Jingles
-* Logged in users can add to their collections with a chosen shelf from the song information page
+* Logged in users can add to their collections from the jingle information page
 
 ## 7. Production README
 * Brief explanation of what the app is and does.
@@ -37,6 +37,7 @@ jollyjingles, a goodreads clone, is a website for users to save and share holida
 * Discussion of two features that show off the team's technical abilities
 * Discussion of both challenges faced and the way the team solved them
 * Code snippets to highlight the best code
+
 ## 8. Bonus Features
-* Search across multiple models (we will implement a search feature by just song title, bonus will be search by multiple models such as artist/album name)
+* Search across multiple models (we will implement a search feature by just jingle title, bonus will be search by multiple models such as artist/album name)
 * Tags
