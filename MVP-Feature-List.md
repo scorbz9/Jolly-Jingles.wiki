@@ -11,16 +11,22 @@ jollyjingles, a goodreads clone, is a website for users to save and share holida
 ## 2. Hosting on Heroku
 
 ## 3. Jingles
-* 
-*
-
-Users can see
+* Users can view song information - middle: (image, song title,  artist, star rating, link to review section, short bio, reviews sections - left: (add to shelf dropdown, rate this jingle, link to lyrics - right: (other songs section (mini explore), holiday tags (bonus), short artist bio)
+* Logged in users can access their collection using the 'My Jingles' link
+* Users can perform searches by song name or artist (bonus)
 
 ## 4. My jingles
+* Logged in users can access saved jingles
+* Logged in users can see their list of shelves and add new shelves
+* Logged in users can rate jingles 
+* Logged in users can view, write, edit, or delete reviews
 
 ## 5. Reviews
+* Logged in users can view write, edit, or delete reviews from the 'My Jingles' page
+* Logged out users can access a review section in each song information page
 
 ## 6. Add to My Jingles
+* Logged in users can add to their collections with a chosen shelf from the song information page
 
 ## 7. Production README
 Brief explanation of what the app is and does.
