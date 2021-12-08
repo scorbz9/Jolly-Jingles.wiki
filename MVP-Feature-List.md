@@ -29,7 +29,7 @@ jollyjingles, a goodreads clone, is a website for users to save and share holida
 * Logged in users can add to their collections with a chosen shelf from the song information page
 
 ## 7. Production README
-Brief explanation of what the app is and does.
+* Brief explanation of what the app is and does.
 How to start development environment
 Technologies used
 Link to live site
