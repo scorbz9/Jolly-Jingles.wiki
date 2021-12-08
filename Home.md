@@ -1,4 +1,4 @@
-# Welcome to the Jolly-Jingles wiki!
+# Welcome to the Jollyjingles wiki!
 
 This example will be based off of Goodreads.
 
