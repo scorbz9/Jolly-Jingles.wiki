@@ -14,7 +14,7 @@ jollyjingles, a goodreads clone, is a website for users to save and share holida
 
 Users can see
 
-## 4. Collection (group of jingles)
+## 4. My jingles
 
 ## 5. Reviews
 
