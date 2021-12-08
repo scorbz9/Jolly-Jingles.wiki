@@ -30,13 +30,13 @@ jollyjingles, a goodreads clone, is a website for users to save and share holida
 
 ## 7. Production README
 * Brief explanation of what the app is and does.
-How to start development environment
-Technologies used
-Link to live site
-Link to Wiki docs
-Discussion of two features that show off the team's technical abilities
-Discussion of both challenges faced and the way the team solved them
-Code snippets to highlight the best code
+* How to start development environment
+* Technologies used
+* Link to live site
+* Link to Wiki docs
+* Discussion of two features that show off the team's technical abilities
+* Discussion of both challenges faced and the way the team solved them
+* Code snippets to highlight the best code
 ## 8. Bonus Features
 * Search across multiple models (we will implement a search feature by just song title, bonus will be search by multiple models such as artist/album name)
 * Tags
