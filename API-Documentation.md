@@ -7,9 +7,9 @@ This web app uses the following API routes to dynamically update the page to cre
 * * DELETE /api/reviews/:id
 
 # JinglesList
-A logged-in user can add or remove a Jingle or Review with visible confirmation without causing a refresh/redirect.
+* A logged-in user can add or remove a Jingle or Review with visible confirmation without causing a refresh/redirect.
 
-POST /api/fauxtweets/:id/likes
-POST /api/fauxcomments/:id/likes
-DELETE /api/fauxtweets/:id/likes
-DELETE /api/fauxcomments/:id/likes
+* * POST /api/fauxtweets/:id/likes
+* * POST /api/fauxcomments/:id/likes
+* * DELETE /api/fauxtweets/:id/likes 
+* * DELETE /api/fauxcomments/:id/likes
