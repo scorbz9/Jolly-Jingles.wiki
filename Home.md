@@ -7,3 +7,5 @@ Jollyjingles, a Goodreads clone, allows users to create and share reviews of hol
 ## [Feature List](https://github.com/scorbz9/Jolly-Jingles/wiki/MVP-Feature-List)
 
 ## [Layout](https://github.com/scorbz9/Jolly-Jingles/wiki/Layout)
+
+## [Database Schema](https://github.com/scorbz9/Jolly-Jingles/wiki/Database-Schema)
