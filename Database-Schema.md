@@ -9,4 +9,5 @@
 | userId      | integer      | foreign key, not null |
 
 `userId` references users table
+
 `jingleId` references jingle table
