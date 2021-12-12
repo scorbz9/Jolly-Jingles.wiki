@@ -37,7 +37,7 @@
 |-------------|-------------|-----------------------|
 | id          | string      | not null, primary key |
 | name        | VARCHAR(50) | not null              |
-| userId      | integer     | not null              |
+| userId      | integer     | not null, foreign key |
 
 ## users
 
