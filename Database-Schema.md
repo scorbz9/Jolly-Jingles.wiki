@@ -18,3 +18,11 @@
 | id          | string    | not null, primary key |
 | jingleId    | integer   | not null, foreign key |
 | listId      | integer   | not null, foreign key |
+
+## List
+
+| column name | data type   | details               |
+|-------------|-------------|-----------------------|
+| id          | string      | not null, primary key |
+| name        | VARCHAR(50) | not null              |
+| userId      | integer     | not null              |
