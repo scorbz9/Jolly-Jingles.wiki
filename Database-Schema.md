@@ -11,6 +11,18 @@
 `userId` references users table,
 `jingleId` references jingle table
 
+## Jingles
+
+| column name | data type    | details               |
+|-------------|--------------|-----------------------|
+| id          | integer      | not null, primary key |
+| name        | VARCHAR(50)  | not null              |
+| artist      | VARCHAR(50)  | not null              |
+| lyrics      | VARCHAR(250) | not null              |
+| avgRating   | integer      | not null              |
+| description | VARCHAR(250) | not null              |
+| image       | VARCHAR      | not null              |
+
 ## Jinglelist
 
 | column name | data type | details               |
