@@ -64,6 +64,7 @@
   * When I'm on the /users/:userId/jingleLists:
     * I can delete a jinglelist.
       * So that I can get rid of a jinglelist when I no longer want it.
+## Reviews
 ## View Reviews
 * As a logged out user, I can view a review from the jingle information page.
  * When I'm on the /jingles/:jingleId:
