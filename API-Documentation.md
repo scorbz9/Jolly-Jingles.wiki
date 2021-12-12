@@ -32,7 +32,7 @@ Back end routes to check over:
 * ```GET /api/users/:userId ``` - A logged in user can view their my jingles list.
 
 <strong>Jingles:</strong>
-* ``` GET /api/jingles ``` - A user can view a list of all jingles
+* ``` GET /api/ ``` - A user can view a list of all jingles
 * ``` GET /api/jingles/:jingleId ``` - A user can view a single jingle
 
 <strong>Jingle List:</strong>
