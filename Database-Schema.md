@@ -38,3 +38,12 @@
 | id          | string      | not null, primary key |
 | name        | VARCHAR(50) | not null              |
 | userId      | integer     | not null              |
+
+## users
+
+| column name    | data type    | details               |
+|----------------|--------------|-----------------------|
+| id             | integer      | not null, primary key |
+| name           | VARCHAR(255) | not null              |
+| email          | VARCHAR(50)  | not null              |
+| hashedPassword | VARCHAR(50)  | not null              |
