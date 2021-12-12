@@ -29,34 +29,41 @@
     * I can log out of my account and be redirected to a page displaying a list of jingles.
       * So that I can easily log out to keep my information secure.
 ## Jingles
+## View a list of Jingles
+* As logged in or logged out user, I want to be able to view a list of jingles.
+  * When I'm on the / page:
+    * I can view a selection of jingles.
+      * So that I can view information for jingles that are new to me and find new jingles to add to my jinglelists.
 ## View Jingle Information
-* As a logged in user, I want to be able to post new FauxTweets.
-  * When I'm on the /new-fauxtweet page:
-    * I can write and submit a new FauxTweet.
-      * So that I can share my thoughts and memes with my friends.
-## Add Jingles to JingleLists
-* As a logged in or logged out user, I want to be able to view a selection of the most recent FauxTweets.
-
-  * When I'm on the /fauxtweets page:
-    * I can view the ten most recently posted FauxTweets.
-      * So that I can read and interact with the thoughts and memes of my friends.
-* As a logged in or logged out user, I want to be able to view a specific FauxTweet and its associated FauxComments and FauxLikes.
-
-  * When I'm on the /fauxtweets/:id page:
-    * I can view the content of the FauxTweet, as well as the associated FauxComments and FauxLikes.
-      * So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the FauxComments.
+* As a logged in or logged out user, I want to be able to view information for a given jingle.
+  * When I'm on the /jingle/:jingleId page:
+    * I can view jingle information and reviews.
+      * So that I can learn new information about a given jingle and see what others think about them.
+## Add and remove Jingles from JingleLists
+* As a logged in user, I want to be able save jingles to a jinglelist.
+  * When I'm on the /jingle/:jingleId page:
+    * I can save a jingle that I like to a list of saved jingles called a jinglelist.
+      * So that I can keep track of the jingles that I like and share them with friends.
+* As a logged in user, I want to be able to remove a particular jingle from a jinglelist
+  * When I'm on the /users/:userId/jinglelists/:jingleListId/ page:
+    * I can remove a jingle that I no longer want on a jinglelist.
+      * So that I can remove jingles when I get tired of them.
 ## JingleLists
 ## View JingleLists
+* As a logged in user, I want to be able to view a list of the jingles that I've previously saved.
+  * When I'm on the /users/:userId/jingleLists/:jingleListId:
+    * I can view a curated list of jingles.
+      * So that I can remember the jingles I've enjoyed as well as share different types of jinglelists with friends.
 ## Create JingleLists
-* As a logged in user, I want to be able to edit my FauxTweets by clicking an Edit button associated with the FauxTweet anywhere that FauxTweet appears.
-  * When I'm on the /fauxtweets, /fauxtweets/:id, or /users/:id/fauxtweets pages:
-    * I can click "Edit" to make permanent changes to FauxTweets I have posted.
-      * So that I can fix any errors I make in my FauxTweets.
+* As a logged in user, I can create a new jinglelist.
+  * When I'm on the /users/:userId/jingleLists:
+    * I can create a new jinglelist and give it a name to distinguish it from the default jinglelist.
+      * So that I can have jinglelists with particular themes to better organize saved jingles or to share with friends.
 ## Delete JingleLists
-* As a logged in user, I want to be able to delete my FauxTweets by clicking a Delete button associated with the FauxTweet anywhere that FauxTweet appears.
-  * When I'm on the /fauxtweets, /fauxtweets/:id, or /users/:id/fauxtweets pages:
-    * I can click "Delete" to permanently delete a FauxTweet I have posted.
-     * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+* As a logged in user, I can delete a jinglelist.
+  * When I'm on the /users/:userId/jingleLists:
+    * I can delete a jinglelist.
+      * So that I can get rid of a jinglelist when I no longer want it.
 ## View Reviews
 ## Create Reviews
 ## Edit Reviews (BONUS)
