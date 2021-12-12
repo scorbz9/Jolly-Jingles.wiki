@@ -16,12 +16,12 @@
 | column name | data type    | details               |
 |-------------|--------------|-----------------------|
 | id          | integer      | not null, primary key |
-| name        | VARCHAR(50)  | not null              |
-| artist      | VARCHAR(50)  | not null              |
-| lyrics      | VARCHAR(250) | not null              |
+| name        | varchar(50)  | not null              |
+| artist      | varchar(50)  | not null              |
+| lyrics      | varchar(250) | not null              |
 | avgRating   | integer      | not null              |
-| description | VARCHAR(250) | not null              |
-| image       | VARCHAR      | not null              |
+| description | varchar(250) | not null              |
+| image       | varchar      | not null              |
 
 ## jinglelist
 
@@ -31,19 +31,24 @@
 | jingleId    | integer   | not null, foreign key |
 | listId      | integer   | not null, foreign key |
 
+`jingleId` references jingles table,
+`listId` references list table,
+
 ## list
 
 | column name | data type   | details               |
 |-------------|-------------|-----------------------|
 | id          | string      | not null, primary key |
-| name        | VARCHAR(50) | not null              |
+| name        | varchar(50) | not null              |
 | userId      | integer     | not null, foreign key |
+
+`userId` references users table,
 
 ## users
 
 | column name    | data type    | details               |
 |----------------|--------------|-----------------------|
 | id             | integer      | not null, primary key |
-| name           | VARCHAR(255) | not null              |
-| email          | VARCHAR(50)  | not null              |
-| hashedPassword | VARCHAR(50)  | not null              |
+| name           | varchar(255) | not null              |
+| email          | varchar(50)  | not null              |
+| hashedPassword | varchar(50)  | not null              |
