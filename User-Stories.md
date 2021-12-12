@@ -65,6 +65,26 @@
     * I can delete a jinglelist.
       * So that I can get rid of a jinglelist when I no longer want it.
 ## View Reviews
+* As a logged out user, I can view a review from the jingle information page.
+ * When I'm on the /jingles/:jingleId:
+    * I can view a list of the reviews that have been left by other users.
+      * So that I can see what other people think about a given jingle.
+* As a logged in user, I can view the reviews I've previously left on saved jingles.
+  * When I'm on the /users/:userId/jingleList/:jingleListId:
+    * I can view each review that I've previously left for a saved jingle.
+      * So that I can read what I've previously thought about a given jingle.
 ## Create Reviews
+* As a logged in user, I can create a review for saved jingle.
+  * When I'm on the /users/:userId/jingleList/:jingleListId:
+    * I can click a create review button and leave a review for a saved jingle.
+      * So that I can record my thoughts on a given jingle and share them with friends.
 ## Edit Reviews (BONUS)
+* As a logged in user, I can edit a given review for saved jingle.
+  * When I'm on the /users/:userId/jingleList/:jingleListId/reviews/:reviewId:
+    * I can click an edit button and edit what I've previously written for a saved jingle.
+      * So that I can update my thoughts on a given jingle if they change and share them with friends.
 ## Delete Reviews
+* As a logged in user, I can delete a given review for saved jingle.
+  * When I'm on the /users/:userId/jingleList/:jingleListId/reviews/:reviewId:
+    * I can click a delete button and delete what I've previously written for a saved jingle.
+      * So that I can get rid of my previous thoughts on a given jingle.
