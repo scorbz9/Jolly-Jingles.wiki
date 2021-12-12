@@ -42,7 +42,7 @@
 | name        | varchar(50) | not null              |
 | userId      | integer     | not null, foreign key |
 
-`userId` references users table,
+`userId` references users table
 
 ## users
 
