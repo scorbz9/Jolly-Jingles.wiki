@@ -17,3 +17,32 @@ This web app uses the following API routes to dynamically update the page to cre
 
   * POST /api/reviews/:id
   * PUT /api/reviews/:id
+
+
+
+
+
+
+
+
+Back end routes to check over:
+
+<strong>Users:</strong>
+* ```POST /api/users ``` - User signup
+* ```GET /api/users/:userId ``` - View a single user
+
+<strong>Jingles:</strong>
+* ``` GET /api/jingles ``` - A user can view a list of all jingles
+* ``` GET /api/jingles/:jingleId ``` - A user can view a single jingle
+
+<strong>Jingle List:</strong>
+* ``` GET /api/users/:userId/jinglelists ``` - A logged in user can retrieve all of their jingle lists.
+* ``` GET /api/users/:userId/jinglelists/:jingleListId ``` - A logged in user can view a specific jingle list.
+* ``` POST /api/users/:userId/jingleLists ``` - A logged in user can create a new jingle list.
+* ``` DELETE /api/users/:userId/jingleLists/:jingleListId ``` A logged in user can delete a jingle list they own.
+
+<strong>Reviews:</strong>
+* ``` GET /api/jingles/:jingleId/reviews ``` - A user can view all reviews for a single jingle.
+* ``` POST /api/jingles/:jingleId/reviews ``` - A logged in user can create a review for a single jingle.
+* ``` PATCH /api/jingles/:jingleId/reviews/:reviewId ``` - A logged in user can edit a review if it belongs to them.
+* ``` DELETE /api/jingles/:jingleId/reviews/:reviewId ``` - A logged in user can delete a review if it belongs to them.
