@@ -36,7 +36,6 @@ Back end routes to check over:
 * ``` GET /api/jingles/:jingleId ``` - A user can view a single jingle
 
 <strong>Jingle List:</strong>
-* ``` GET /api/users/:userId/jinglelists ``` - A logged in user can retrieve all of their jingle lists.
 * ``` GET /api/users/:userId/jinglelists/:jingleListId ``` - A logged in user can view a specific jingle list.
 * ``` POST /api/users/:userId/jingleLists ``` - A logged in user can create a new jingle list.
 * ``` DELETE /api/users/:userId/jingleLists/:jingleListId ``` A logged in user can delete a jingle list they own.
