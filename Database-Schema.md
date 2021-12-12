@@ -11,7 +11,7 @@
 `userId` references users table,
 `jingleId` references jingle table
 
-## Jingles
+## jingles
 
 | column name | data type    | details               |
 |-------------|--------------|-----------------------|
@@ -23,7 +23,7 @@
 | description | VARCHAR(250) | not null              |
 | image       | VARCHAR      | not null              |
 
-## Jinglelist
+## jinglelist
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -31,7 +31,7 @@
 | jingleId    | integer   | not null, foreign key |
 | listId      | integer   | not null, foreign key |
 
-## List
+## list
 
 | column name | data type   | details               |
 |-------------|-------------|-----------------------|
