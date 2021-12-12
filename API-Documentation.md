@@ -44,5 +44,5 @@ Back end routes to check over:
 <strong>Reviews:</strong>
 * ``` GET /api/jingles/:jingleId/reviews ``` - A user can view all reviews for a single jingle.
 * ``` POST /api/jingles/:jingleId/reviews ``` - A logged in user can create a review for a single jingle.
-* ``` PATCH /api/jingles/:jingleId/reviews/:reviewId ``` - A logged in user can edit a review if it belongs to them.
+* ``` PATCH /api/jingles/:jingleId/reviews/:reviewId ``` - A logged in user can edit a review if it belongs to them. (BONUS /OPTIONAL)
 * ``` DELETE /api/jingles/:jingleId/reviews/:reviewId ``` - A logged in user can delete a review if it belongs to them.
