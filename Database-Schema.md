@@ -10,3 +10,11 @@
 
 `userId` references users table,
 `jingleId` references jingle table
+
+## Jinglelist
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | string    | not null, primary key |
+| jingleId    | integer   | not null, foreign key |
+| listId      | integer   | not null, foreign key |
