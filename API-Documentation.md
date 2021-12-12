@@ -29,7 +29,7 @@ Back end routes to check over:
 
 <strong>Users:</strong>
 * ```POST /api/users ``` - User signup
-* ```GET /api/users/:userId ``` - View a single user
+* ```GET /api/users/:userId ``` - A logged in user can view their my jingles list.
 
 <strong>Jingles:</strong>
 * ``` GET /api/jingles ``` - A user can view a list of all jingles
