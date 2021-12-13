@@ -11,3 +11,5 @@ Jollyjingles, a Goodreads clone, allows users to create and share reviews of hol
 ## [Database Schema](https://github.com/scorbz9/Jolly-Jingles/wiki/Database-Schema)
 
 ## [Frontend Routes](https://github.com/scorbz9/Jolly-Jingles/wiki/Frontend-Routes)
+
+## [API Documentation](https://github.com/scorbz9/Jolly-Jingles/wiki/API-Documentation)
