@@ -50,5 +50,5 @@
 |----------------|--------------|-----------------------|
 | id             | integer      | not null, primary key |
 | name           | varchar(255) | not null              |
-| email          | varchar(50)  | not null              |
+| email          | varchar(50)  | not null, unique      |
 | hashedPassword | varchar(50)  | not null              |
