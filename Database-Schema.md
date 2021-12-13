@@ -20,7 +20,7 @@
 | artist      | varchar(50)  | not null              |
 | lyrics      | varchar(250) | not null              |
 | avgRating   | integer      | not null              |
-| description | varchar(250) | not null              |
+| description | varchar(500) | not null              |
 | image       | varchar      | not null              |
 
 ## jinglelist
