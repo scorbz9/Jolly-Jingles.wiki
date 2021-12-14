@@ -7,7 +7,7 @@ middle: (image, song title,  artist, star rating, link to review section, short 
 right: (other jingles section (mini explore), holiday tags (bonus), short artist bio)
 
 ## My Jingles Page:
-![wireframe-for-users/:userId](https://postimg.cc/PvWX2dHg)
+![](https://postimg.cc/PvWX2dHg)
 
 ## Explore Page:
 ![](https://imgur.com/u78PmVf.png)
