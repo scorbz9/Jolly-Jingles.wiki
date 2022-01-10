@@ -16,7 +16,7 @@ Lairbnb, an Airbnb clone, allows users to reserve bookings for scary houses and 
 * Users can perform searches by jingle name
 
 ## 4. Bookings
-* Logged in users can access saved jingles
+* Logged in users can create bookings for spots
 * Logged in users can see their list of collections and add new collections
 * Logged in users can rate jingles 
 * Logged in users can view, write, edit, or delete reviews
